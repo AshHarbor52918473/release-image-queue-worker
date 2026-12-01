@@ -1,0 +1,19 @@
+# release-image-queue-worker
+
+> A Java service that paces queued developer-tool images and reports release-ready resize results.
+
+## What this repository proves
+
+User outcome: Replace a private image worker with a small queue-paced release service and observable diagnostics.
+Use case: release image backlog
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: queue.consume, image.resize
+Runnable entry points: see README.md
+Verification sources: `src/test/java/education/devtools/batch/ReleaseImageBatchTest.java`, `src/test/java/education/devtools/infrai/InfraiHttpGatewayTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
